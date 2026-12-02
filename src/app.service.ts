@@ -3,6 +3,11 @@ import { Injectable } from '@nestjs/common';
 @Injectable()
 export class AppService {
   getHello(): string {
-    return ' Hello from feature-test branch!git status !!';
+    return ' Hello from Appservice!!';
+  }
+
+
+  getHelloNagesh():string{
+    return 'hello Nagesh ';
   }
 }
